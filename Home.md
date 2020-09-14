@@ -7,6 +7,7 @@
 If you decide to use any code from this project your project must be open source. Also, if you if you modify this I would appreciate the changes being documented and the source code shared on GitHub.
 
 ### USAGE
+***
 For Linux (Ubuntu 20.04) setup, please click here.
 
 For Windows setup, please click here
@@ -16,4 +17,5 @@ For MacOS setup, please click here.
 Join my [Discord guild](https://discord.gg/jZm4qNF) for help with usage.
 
 ### ADDITIONAL INFO
+***
 Please report any bugs in my Discord. There are still many bugs which I'm working on finding and resolving.
