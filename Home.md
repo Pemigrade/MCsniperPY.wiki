@@ -1,4 +1,4 @@
-[](https://camo.githubusercontent.com/c844e2b492180d1d51df53bb022a47c9cee35cbd/68747470733a2f2f692e696d6775722e636f6d2f716472325a48442e706e67)
+[](https://i.imgur.com/KNAImih.png)
 ### An easy to use, fast, and async name sniper written in python.
 ***
 
