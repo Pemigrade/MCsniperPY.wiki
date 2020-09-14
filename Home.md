@@ -1,4 +1,4 @@
-https://i.imgur.com/KNAImih.png
+![MCsniperPY](https://i.imgur.com/qdr2ZHD.png)
 ### An easy to use, fast, and async name sniper written in python.
 ***
 
