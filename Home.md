@@ -8,8 +8,11 @@ If you decide to use any code from this project your project must be open source
 
 ### USAGE
 For Linux (Ubuntu 20.04) setup, please click here.
+
 For Windows setup, please click here
+
 For MacOS setup, please click here.
+
 Join my [Discord guild](https://discord.gg/jZm4qNF) for help with usage.
 
 ### ADDITIONAL INFO
