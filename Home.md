@@ -1,4 +1,4 @@
-[](https://i.imgur.com/KNAImih.png)
+https://i.imgur.com/KNAImih.png
 ### An easy to use, fast, and async name sniper written in python.
 ***
 
