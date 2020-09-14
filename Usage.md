@@ -1,8 +1,29 @@
 ### LINUX USAGE
-The Linux usage steps are written for Ubuntu 20.04. Different operating systems may have different steps.
+***
+The Linux usage steps are written for Ubuntu 20.04. Different operating systems may have different steps. You should follow the Linux setup guide if you are configuring MCsniperPY on a VPS. You can buy VPS from vultr using [my referral link](https://www.vultr.com/?ref=8671284-6G) for $100 free credit. You can also use any other VPS provider. If you choose to purchase a VPS, make sure to set up a root password rather than using SSH keys.
+1. Open a command prompt/terminal window.
+2. If you are using a VPS, type `ssh root@1.2.3.4`, where `1.2.3.4` is the IP of the Linux VPS. If you are executing the commands directly on the Linux machine, you can skip to step 4.
+3. You'll be prompted for a password. Type the password. It will look like you're not typing anything. This is intentional. Just type the password and hit enter.
+4. Type the following commands, in order:
+`apt update
+mkdir /etc/snipe
+git clone https://github.com/Kqzz/MCsniperPY.git
+nano /etc/snipe/MCsniperPY/accounts.txt
+cd /etc/snipe/MCsniperPY
+apt-get install python3-pip
+apt update
+pip3 install -r requirements.txt
+apt-get install chrony
+chronyd -q`
+5. Type >generate in #bot-commands to receive a webhook that will announce your snipes to the Discord server. A Disord bot will DM you a code. Copy this code in its entirety.
+6. Switch to the command prompt/terminal and type `nano /etc/snipe/webhook.txt`
+6. Paste the code by right-clicking inside of the window. If the code is not pasted after right-clicking, try Ctrl + V and Shift + Ins
+nano /etc/snipe/skin.txt
+cd /etc/snipe/MCsniperPY && python3 snipe.py
 
 ### WINDOWS USAGE
+***
 The Windows usage steps are written for Windows 10. Different versions may have different steps.
 
 ### MACOS USAGE
-
+***
