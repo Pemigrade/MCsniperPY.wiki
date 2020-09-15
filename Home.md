@@ -8,17 +8,14 @@ If you decide to use any code from this project your project must be open source
 
 ### USAGE
 ***
-For Linux (Ubuntu 20.04) setup, please [click here](https://github.com/Pemigrade/MCsniperPY/wiki/Usage#linux-usage).
-
-For Windows setup, please [click here](https://github.com/Pemigrade/MCsniperPY/wiki/Usage#windows-usage).
-
-For MacOS setup, please [click here](https://github.com/Pemigrade/MCsniperPY/wiki/Usage#macos-usage).
-
+For Linux (Ubuntu 20.04) setup, please [click here](https://github.com/Pemigrade/MCsniperPY/wiki/Usage#linux-usage).  
+For Windows setup, please [click here](https://github.com/Pemigrade/MCsniperPY/wiki/Usage#windows-usage).  
+For MacOS setup, please [click here](https://github.com/Pemigrade/MCsniperPY/wiki/Usage#macos-usage).  
 Join my [Discord guild](https://discord.gg/jZm4qNF) for additional help with usage.
-
-### UNDER CONSTRUCTION
-The wiki is currently being created. Planned additions include Windows setup instructions, MacOS setup instructions, and a guide to calculating delays.
 
 ### ADDITIONAL INFO
 ***
 Please report any bugs in my Discord. There are still many bugs which I'm working on finding and resolving.
+
+### UNDER CONSTRUCTION
+The wiki is currently being created. Planned additions include Windows setup instructions, MacOS setup instructions, and a guide to calculating delays.
