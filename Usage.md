@@ -5,8 +5,8 @@ The Linux usage steps are written for Ubuntu 20.04. Different operating systems 
 2. If you are using a VPS, type `ssh root@1.2.3.4`, where `1.2.3.4` is the IP of the Linux VPS. If you are executing the commands directly on the Linux machine, you can skip to step 4.
 3. You'll be prompted for a password. Type the password. It will look like you're not typing anything. This is intentional. Just type the password and hit enter.
 4. Type the following commands, in order:
-`apt update  
-mkdir /etc/snipe  
+`apt update`  
+`mkdir /etc/snipe  
 git clone https://github.com/Kqzz/MCsniperPY.git  
 nano /etc/snipe/MCsniperPY/accounts.txt  
 cd /etc/snipe/MCsniperPY  
