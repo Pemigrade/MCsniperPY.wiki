@@ -26,6 +26,21 @@ The Linux usage steps are written for Ubuntu 20.04. Different operating systems 
 13. Add the account info into this file in the format `email:password:answer to security question 1:answer to security question 2:answer to security question 3`. If there are no security questions, you can simply write `email:password`. To add more than 1 account, add the second accounts info to the second line. You may add up to 30 accounts.
 14. Save and close the file.
 15. Type `cd /etc/snipe/MCsniperPY && python3 snipe.py` and follow the prompts.
+16. To snipe another name, just retype `cd /etc/snipe/MCsniperPY && python3 snipe.py`.
+If you would have a VPS and would like to reconnect to it after closing the window, you can re-open command prompt/terminal and type `ssh root@1.2.3.4` again. 
+
+## Advanced Usage
+If you are using a VPS, you may occasionally timeout if you are inactive in the command prompt/terminal window for a long enough time. To resolve this problem, please use an SSH client like [PuTTY](https://www.putty.org/). After downloading PuTTY, follow the steps below to enable TCP keepalives.
+1. Click on the "Session" category.
+2. Under the "Load, save or delete a stored session" divider, select "Default Settings". Press "Load".
+3. Click on the "Connection" category.
+4. Change "Seconds between keelalives (0 to turn off)" to 10.
+5. Check the box labeled "Enable TCP keepalives (SO_KEEPALIVE option)".
+6. Return to the "Session" category, select "Default Settings", and press "Save"
+7. Type the IP of your machine into the "Host Name" textbox.
+8. Type an alias for the machine in the "Saved Sessions" textbox. Hit "Save".
+9. Click "Open".
+If you want to re-connect to your machine, you can open PuTTY, select the alias of the machine from the "Load, save or delete a stored session" divider, press "Load", then press "Open".
 
 ### WINDOWS USAGE
 ***
