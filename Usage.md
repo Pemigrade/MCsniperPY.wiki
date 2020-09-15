@@ -17,8 +17,8 @@ The Linux usage steps are written for Ubuntu 20.04. Different operating systems 
 `chronyd -q`  
 5. Type `>generate` in #bot-commands to receive a webhook that will announce your snipes to the Discord server. A Disord bot will DM you a code. Copy this code in its entirety.
 6. Switch to the command prompt/terminal and type `nano /etc/snipe/MCsniperPY/webhook.txt`
-7. Paste the code by right-clicking inside of the window. If the code is not pasted after right-clicking, try `Ctrl` + `V` and `Shift` + `Ins`
-8. Save the file by pressing `Ctrl` + `X`. Press `Y`, then press `Enter` to commit your changes.
+7. Paste the code by right-clicking inside of the window. If the code is not pasted after right-clicking, try <kbd>Ctrl</kbd> + <kbd>V</kbd> and <kbd>Shift</kbd> + <kbd>Ins</kbd>
+8. Save the file by pressing <kbd>Ctrl</kbd> + <kbd>X</kbd>. Press <kbd>Y</kbd>, then press <kbd>Enter</kbd> to commit your changes.
 9. Go to [imgur.com](https://imgur.com) and upload a .png file for the skin you want to automatically upload upon sniping a name. Then, right-click the image and select "Copy image address"
 10. Type `nano /etc/snipe/MCsniperPY/skin.txt`.
 11. Paste the image address and save the file.
