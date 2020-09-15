@@ -5,16 +5,16 @@ The Linux usage steps are written for Ubuntu 20.04. Different operating systems 
 2. If you are using a VPS, type `ssh root@1.2.3.4`, where `1.2.3.4` is the IP of the Linux VPS. If you are executing the commands directly on the Linux machine, you can skip to step 4.
 3. You'll be prompted for a password. Type the password. It will look like you're not typing anything. This is intentional. Just type the password and hit enter.
 4. Type the following commands, in order:
-`apt update
-mkdir /etc/snipe
-git clone https://github.com/Kqzz/MCsniperPY.git
-nano /etc/snipe/MCsniperPY/accounts.txt
-cd /etc/snipe/MCsniperPY
-apt-get install python3-pip
-apt update
-pip3 install -r requirements.txt
-apt-get install chrony
-chronyd -q`
+`apt update  
+mkdir /etc/snipe  
+git clone https://github.com/Kqzz/MCsniperPY.git  
+nano /etc/snipe/MCsniperPY/accounts.txt  
+cd /etc/snipe/MCsniperPY  
+apt-get install python3-pip  
+apt update  
+pip3 install -r requirements.txt  
+apt-get install chrony  
+chronyd -q  `
 5. Type >generate in #bot-commands to receive a webhook that will announce your snipes to the Discord server. A Disord bot will DM you a code. Copy this code in its entirety.
 6. Switch to the command prompt/terminal and type `nano /etc/snipe/webhook.txt`
 6. Paste the code by right-clicking inside of the window. If the code is not pasted after right-clicking, try Ctrl + V and Shift + Ins
