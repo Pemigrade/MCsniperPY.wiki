@@ -8,13 +8,13 @@ If you decide to use any code from this project your project must be open source
 
 ### USAGE
 ***
-For Linux (Ubuntu 20.04) setup, please click here.
+For Linux (Ubuntu 20.04) setup, please [click here](https://github.com/Pemigrade/MCsniperPY/wiki/Usage#linux-usage).
 
-For Windows setup, please click here
+For Windows setup, please [click here](https://github.com/Pemigrade/MCsniperPY/wiki/Usage#windows-usage).
 
-For MacOS setup, please click here.
+For MacOS setup, please [click here](https://github.com/Pemigrade/MCsniperPY/wiki/Usage#macos-usage).
 
-Join my [Discord guild](https://discord.gg/jZm4qNF) for help with usage.
+Join my [Discord guild](https://discord.gg/jZm4qNF) for additional help with usage.
 
 ### ADDITIONAL INFO
 ***
