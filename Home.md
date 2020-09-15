@@ -15,7 +15,7 @@ Join my [Discord guild](https://discord.gg/jZm4qNF) for additional help with usa
 
 ### ADDITIONAL INFO
 ***
-Please report any bugs in my Discord. There are still many bugs which I'm working on finding and resolving.
+Please report any bugs in my Discord. There are still many bugs that I'm working on finding and resolving.
 
 ### UNDER CONSTRUCTION
 The wiki is currently being created. Planned additions include Windows setup instructions, MacOS setup instructions, and a guide to calculating delays.
