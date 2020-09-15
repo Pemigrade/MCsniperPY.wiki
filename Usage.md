@@ -14,12 +14,18 @@ The Linux usage steps are written for Ubuntu 20.04. Different operating systems 
 `apt update`  
 `pip3 install -r requirements.txt`  
 `apt-get install chrony`  
-`chronyd -q`
-5. Type >generate in #bot-commands to receive a webhook that will announce your snipes to the Discord server. A Disord bot will DM you a code. Copy this code in its entirety.
-6. Switch to the command prompt/terminal and type `nano /etc/snipe/webhook.txt`
-6. Paste the code by right-clicking inside of the window. If the code is not pasted after right-clicking, try Ctrl + V and Shift + Ins
-nano /etc/snipe/skin.txt
-cd /etc/snipe/MCsniperPY && python3 snipe.py
+`chronyd -q`  
+5. Type `>generate` in #bot-commands to receive a webhook that will announce your snipes to the Discord server. A Disord bot will DM you a code. Copy this code in its entirety.
+6. Switch to the command prompt/terminal and type `nano /etc/snipe/MCsniperPY/webhook.txt`
+7. Paste the code by right-clicking inside of the window. If the code is not pasted after right-clicking, try `Ctrl` + `V` and `Shift` + `Ins`
+8. Save the file by pressing `Ctrl` + `X`. Press `Y`, then press `Enter` to commit your changes.
+9. Go to [imgur.com](https://imgur.com) and upload a .png file for the skin you want to automatically upload upon sniping a name. Then, right-click the image and select "Copy image address"
+10. Type `nano /etc/snipe/MCsniperPY/skin.txt`.
+11. Paste the image address and save the file.
+12. Type `nano /etc/snipe/MCsniperPY/accounts.txt`
+13. Add the account info into this file in the format `email:password:answer to security question 1:answer to security question 2:answer to security question 3`. If there are no security questions, you can simply write `email:password`. To add more than 1 account, add the second accounts info to the second line. You may add up to 30 accounts.
+14. Save and close the file.
+15. Type `cd /etc/snipe/MCsniperPY && python3 snipe.py` and follow the prompts.
 
 ### WINDOWS USAGE
 ***
