@@ -1,4 +1,4 @@
-# LINUX USAGE
+## LINUX USAGE
 The Linux usage steps are written for Ubuntu 20.04. Different operating systems may have different steps. You should follow the Linux setup guide if you are configuring MCsniperPY on a VPS. You can buy VPS from vultr using [my referral link](https://www.vultr.com/?ref=8671284-6G) for $100 free credit. You can also use any other VPS provider. If you choose to purchase a VPS, make sure to set up a root password rather than using SSH keys.
 1. Open a command prompt/terminal window.
 2. If you are using a VPS, type `ssh root@1.2.3.4`, where `1.2.3.4` is the IP of the Linux VPS. If you are executing the commands directly on the Linux machine, you can skip to step 4.
@@ -44,7 +44,7 @@ If you want to re-connect to your machine, you can open PuTTY, select the alias 
 ### Video Tutorial
 You can also watch a tutorial video that will give a brief overview of VPS setup [here](https://www.youtube.com/watch?v=CEXcNiTyP7Q).
 ***
-# WINDOWS USAGE
+## WINDOWS USAGE
 The Windows usage steps are written for Windows 10. Different versions may have different steps.
 ***
-# MACOS USAGE
+## MACOS USAGE
