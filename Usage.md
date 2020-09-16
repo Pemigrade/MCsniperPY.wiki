@@ -1,4 +1,4 @@
-### LINUX USAGE
+# LINUX USAGE
 ***
 The Linux usage steps are written for Ubuntu 20.04. Different operating systems may have different steps. You should follow the Linux setup guide if you are configuring MCsniperPY on a VPS. You can buy VPS from vultr using [my referral link](https://www.vultr.com/?ref=8671284-6G) for $100 free credit. You can also use any other VPS provider. If you choose to purchase a VPS, make sure to set up a root password rather than using SSH keys.
 1. Open a command prompt/terminal window.
@@ -29,7 +29,7 @@ The Linux usage steps are written for Ubuntu 20.04. Different operating systems 
 16. To snipe another name, just retype `cd /etc/snipe/MCsniperPY && python3 snipe.py`.
 If you would have a VPS and would like to reconnect to it after closing the window, you can re-open command prompt/terminal and type `ssh root@1.2.3.4` again. 
 
-# Advanced Usage
+### Advanced Usage
 If you are using a VPS, you may occasionally timeout if you are inactive in the command prompt/terminal window for a long enough time. To resolve this problem, please use an SSH client like [PuTTY](https://www.putty.org/). After downloading PuTTY, follow the steps below to enable TCP keepalives.
 1. Click on the "Session" category.
 2. Under the "Load, save or delete a stored session" divider, select "Default Settings". Press "Load".
@@ -42,12 +42,12 @@ If you are using a VPS, you may occasionally timeout if you are inactive in the 
 9. Click "Open".
 If you want to re-connect to your machine, you can open PuTTY, select the alias of the machine from the "Load, save or delete a stored session" divider, press "Load", then press "Open".
 
-# Video Tutorial
+### Video Tutorial
 You can also watch a tutorial video that will give a brief overview of VPS setup [here](https://www.youtube.com/watch?v=CEXcNiTyP7Q).
 
-### WINDOWS USAGE
+# WINDOWS USAGE
 ***
 The Windows usage steps are written for Windows 10. Different versions may have different steps.
 
-### MACOS USAGE
+# MACOS USAGE
 ***
