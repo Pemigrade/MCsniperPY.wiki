@@ -43,8 +43,8 @@ If you want to re-connect to your machine, you can open PuTTY, select the alias 
 
 ### Video Tutorial
 You can also watch a tutorial video that will give a brief overview of VPS setup [here](https://www.youtube.com/watch?v=CEXcNiTyP7Q).
-
+***
 # WINDOWS USAGE
 The Windows usage steps are written for Windows 10. Different versions may have different steps.
-
+***
 # MACOS USAGE
